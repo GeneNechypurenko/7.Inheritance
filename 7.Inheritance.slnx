@@ -1,6 +1,7 @@
-﻿<Solution>
+<Solution>
   <Project Path="01.Inheritance/01.Inheritance.csproj" />
   <Project Path="02.AbstractClasses/02.AbstractClasses.csproj" />
   <Project Path="03.CustomExceptions/03.CustomExceptions.csproj" />
   <Project Path="HomeWork07/HomeWork07.csproj" />
+  <Project Path="HW07Solution/HW07Solution.csproj" Id="5bdf1df1-d578-4ee4-8fe5-dff8b746bb0b" />
 </Solution>
